@@ -1,0 +1,46 @@
+{
+  "name": "equirect-360-viewer",
+  "version": "1.0.0",
+  "description": "Zero-dependency (<5 KB) WebGL2/WebGL1 360° equirectangular panorama & skybox viewer with progressive 2K-to-8K texture hot-swap, anisotropic filtering, pinch-to-zoom, and UV hotspot picking.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "360",
+    "panorama",
+    "equirectangular",
+    "skybox",
+    "webgl",
+    "webgl2",
+    "vr",
+    "webxr",
+    "hdri",
+    "panorama-viewer",
+    "360-viewer",
+    "iris360"
+  ],
+  "author": "Virelara <support@virelara.com>",
+  "license": "MIT",
+  "homepage": "https://virelara.com/ai-360-panorama-generator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/virelara/equirect-360-viewer.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
